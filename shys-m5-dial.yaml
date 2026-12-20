@@ -15,9 +15,9 @@ esphome:
       - Wire
       - EEPROM
       - ArduinoJson
-      - m5stack/M5Unified@0.2.14
+      - M5Unified=https://github.com/m5stack/M5Unified.git#f1a571ffcd63816153c429d3d3711f63ff7e9334  # develop: IDF 6 / std::isfinite fix, newer than 0.3.1
       - m5stack/M5Dial@1.0.3
-      - m5stack/M5GFX@0.2.28
+      - M5GFX=https://github.com/m5stack/M5GFX.git#d16677c06e7df8be426a2dbdce9a6b4487594276  # develop: matches M5Unified develop (0.2.28 gone from registry)
 
 external_components:
   - source:
